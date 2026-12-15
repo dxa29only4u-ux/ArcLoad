@@ -16,7 +16,7 @@ trap 'rm -rf "$WORK_DIR"' EXIT
 git clone --no-checkout "$UPSTREAM_REPO" "$WORK_DIR/upstream"
 git -C "$WORK_DIR/upstream" fetch --depth 1 origin "$UPSTREAM_SHA"
 git -C "$WORK_DIR/upstream" checkout --detach FETCH_HEAD
-rsync -a --exclude='.git/' "$WORK_DIR/upstream/" ./
+rsync -a --exclude='.git/' --exclude='.github/workflows/' "$WORK_DIR/upstream/" ./
 
 python3 - <<'PY'
 from pathlib import Path
