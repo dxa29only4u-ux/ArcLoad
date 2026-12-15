@@ -1,25 +1,27 @@
 # ArcLoad
 
-ArcLoad is an Android download manager project based on the open-source [AB Download Manager](https://github.com/amir1376/ab-download-manager).
+ArcLoad is an Android download manager based on the Android application and download engine from AB Download Manager.
 
-## Project direction
+## Project status
 
-- Android application (Kotlin / Jetpack Compose).
-- Preserve the upstream download engine and core functionality.
-- Replace the application identity, package ID, icons, and user-facing branding with ArcLoad.
-- Add ArcLoad-specific download features only after the upstream Android build is reproducible.
+- Android source imported and branded as ArcLoad.
+- Application ID: com.dx29.arcload
+- Minimum Android version: Android 8.0 (API 26).
+- Main implementation: Kotlin, Jetpack Compose and the upstream downloader modules.
+- Android debug APK is built by GitHub Actions on pushes to main.
 
-## Upstream and licensing
+## Build locally
 
-This project uses AB Download Manager as its upstream codebase. The upstream repository is licensed under Apache License 2.0.
+Use JDK 25 and Android SDK 37, then run:
 
-- Upstream: https://github.com/amir1376/ab-download-manager
-- License: Apache-2.0
+    ./gradlew :android:app:assembleDebug
 
-Copyright and license notices from upstream components must be preserved. See the upstream LICENSE and source-file notices for applicable terms.
+APK output:
 
-## Build status
+    android/app/build/outputs/apk/debug/app-debug.apk
 
-The repository is being initialized. No APK has been published yet.
+## Upstream and license
 
-The upstream project currently contains an Android module under `android/app` and uses Gradle. ArcLoad's Android build workflow and branding changes will be added after the source baseline is imported and verified.
+ArcLoad is a derivative work of AB Download Manager. The original Apache-2.0 license is retained in LICENSE, and upstream attribution and the pinned source revision are recorded in UPSTREAM.md.
+
+ArcLoad branding and application identifiers are changed; upstream copyright and license notices in source files are preserved.

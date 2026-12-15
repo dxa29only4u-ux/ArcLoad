@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ArcLoad</string>
+    <string name="app_short_name">ArcLoad</string>
+    <string name="app_browser">ArcLoad Browser</string>
+</resources>
