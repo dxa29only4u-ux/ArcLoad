@@ -1,0 +1,8 @@
+name: ArcLoad workflow sanity check
+on: push
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check runner
+        run: echo "workflow parser OK"
